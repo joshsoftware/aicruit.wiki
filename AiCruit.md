@@ -20,7 +20,7 @@ Human Resources (HR) reviews the rated resumes through a dashboard. Based on the
 Shortlisted candidates go through the interview stage. Interviews can be scheduled through the platform and may include one or more rounds.
 
 6. Interview Summary Upload
-Once the interview is complete, the HR team uploads a summary or structured feedback document describing the candidate's performance, communication, and other evaluation metrics.
+Once the interview is complete, the HR team uploads a interview summary  describing the candidate's performance, communication, and other evaluation metrics.
 
 7. AI Analysis by Olama
 The uploaded interview summary is analyzed by an AI model named Olama. It processes the summary and assigns an interview score to the candidate, offering insights into their strengths, weaknesses, and overall fit for the role.
