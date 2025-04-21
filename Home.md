@@ -1,1 +1,2 @@
 
+AiCruit is an advanced AI-powered solution designed to streamline the recruitment process for HR departments. Traditional recruitment involves manually reviewing thousands of resumes, which is time-consuming and prone to human error. AiCruit automates and optimizes this process by leveraging artificial intelligence to evaluate candidates based on their resumes, interview performance, and alignment with job requirements. This system significantly reduces the workload for HR teams while enhancing the quality of candidate selection
