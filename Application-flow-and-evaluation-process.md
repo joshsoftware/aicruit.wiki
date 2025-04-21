@@ -1,6 +1,6 @@
 
 
-Application Flow
+**Application Flow**
 
 **Input**: HR uploads JDs and provides access to a drive containing all resumes.
 
