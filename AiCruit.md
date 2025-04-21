@@ -1,5 +1,4 @@
 
-Overview
 Aicruit is an AI-based smart platform designed to streamline the hiring process. It automates and enhances recruitment by intelligently managing the candidate journey — from job application to final evaluation — using machine learning and natural language processing.
 
 publishing the job description as the first step:
